@@ -121,6 +121,26 @@ retriever = MultiQueryRetriever.from_llm(
 
 ---
 
+## Service Interface
+
+<br>
+
+<br>
+
+| <img width="600" alt="챗봇 질문 리스트 추천" src="https://github.com/user-attachments/assets/9c702273-8149-4711-869d-ffd19d5985a8" /> | <img width="600" alt="챗봇 답변 화면" src="https://github.com/user-attachments/assets/87e277f0-dca7-4b82-9a00-61c792140dc0" /> |
+|:---:|:---:|
+| **질문 리스트 추천** | **챗봇 답변 화면** |
+
+| <img width="600" alt="공통 FAQ" src="https://github.com/user-attachments/assets/3499a901-8d69-4e55-b6e7-cd4c43445a19" /> | <img width="600" alt="수시 FAQ" src="https://github.com/user-attachments/assets/02a0527e-8a11-4b8b-91b7-0cc3dc3e4239" /> |
+|:---:|:---:|
+| **공통 FAQ** | **수시 FAQ** |
+
+<br>
+
+
+
+---
+
 ## Tech Stack
 <div>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
