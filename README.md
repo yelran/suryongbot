@@ -1,49 +1,23 @@
 ###### 🏆 2025 성신여대 IT 경진대회 최우수상
 
-# 성신여대 모집요강 기반 입시 정보 · 페이지 출처 제공 RAG 챗봇
-
-<img width="1670" height="941" alt="표지_글자 없는 버전" src="https://github.com/user-attachments/assets/d5d1f157-b48a-423f-a704-854fa96ead93" />
-
-
-
-<br>
-<br>
-
----
-
-## 📌 Project Overview
-> **수룡이**는 성신여자대학교 2026학년도 수시 모집요강을 기반으로,
-> 사용자의 질문에 **근거 문단과 페이지 출처를 함께 제공**하는 RAG(Retrieval-Augmented Generation) 챗봇입니다.
-
-<br>
-
-두꺼운 모집요강 PDF를 처음부터 끝까지 읽지 않아도, 문장 하나로 질문하면
-관련 내용을 찾아 답변하고 "몇 페이지 근거인지"까지 알려줍니다.
+# RAG 기반 입시 챗봇, 수룡이
+> 성신여자대학교 2026학년도 수시 모집요강 기반 RAG 챗봇
 
 <br>
 
 ---
 
-## 🎯 Problem & Solution
-
-### &ensp;[Problem]
-- **기능 부재** — 학교 홈페이지에는 입시 정보를 대화형으로 찾아볼 수 있는 기능이 없음
-- **번거로움** — 원하는 정보가 몇 페이지에 있는지 몰라 모집요강을 처음부터 훑어야 함
-- **시간 소모** — 입시 정보를 빠르게 확인하고 싶은 수험생에게는 비효율적인 탐색 과정
-
-<br>
-
-### &ensp;[Solution]
-- **대화형 챗봇** — 문장 형태의 질문으로 자연스럽게 입시 정보 탐색
-- **RAG 기반 답변** — 모집요강 원문을 검색해 답변을 생성, 환각(hallucination) 최소화
-- **페이지 출처 제공** — 답변의 근거가 된 페이지를 조건 검증 후 표기해 신뢰성 확보
-- **추천 검색어 리스트** — 무엇을 물어야 할지 모르는 사용자를 위한 질문 예시 제공
-
+## 프로젝트 개요
+ 
+학교 입학처 홈페이지에는 입시 챗봇이 없어, 수험생은 원하는 정보를 찾기 위해 모집요강을 처음부터 훑어야 한다. 입시 정보를 빠르고 정확하게 확인하고 싶은 수험생에게 이러한 탐색 과정은 번거롭고 시간이 많이 든다.
+ 
+이에 본 프로젝트는 성신여자대학교 2026학년도 수시 모집요강을 기반으로 **RAG 기반 대화형 챗봇 '수룡이'**를 개발했다. 질문하면 모집요강 원문에서 관련 내용을 검색해 답변을 생성하고, 근거가 된 페이지를 조건 검증 후 함께 표기해 신뢰성을 확보했다. 또한 질문 확장 검색과 추천 검색어를 제공해 무엇을 물어야 할지 모르는 사용자도 원하는 정보를 쉽게 찾을 수 있다.
 <br>
 
 ---
 
-## ✨ Key Features
+## 주요 기능
+
 - **대화형 RAG 챗봇** — GPT-4o 기반, 수시 모집요강 원문에 근거한 답변 생성
 - **멀티쿼리 검색** — 질문 하나를 유사 질문 3~5개로 확장해 검색 recall 향상
 - **조건부 출처 표기** — 5가지 검증 조건을 모두 만족할 때만 `<출처: p.xx>` 표기, 근거 없는 추측 방지
@@ -54,7 +28,7 @@
 
 ---
 
-## ⚙️ Service Flowchart
+## 파이프라인
 
 <p align="center">
   <img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/a593f910-5ac3-48a1-944b-7236024524ad" />
@@ -65,7 +39,7 @@
 
 ---
 
-## ⚛️ RAG Pipeline
+## RAG 구현 과정
 
 ### 1. 데이터 수집 & 전처리
 - 2026 수시 모집요강 PDF 1~60p를 GPT로 텍스트만 추출 (표+텍스트 혼합 구조 → 텍스트로 통합)
@@ -122,7 +96,7 @@ retriever = MultiQueryRetriever.from_llm(
 
 ---
 
-## Service Interface
+## 서비스 화면 구성
 
 <br>
 
@@ -142,7 +116,7 @@ retriever = MultiQueryRetriever.from_llm(
 
 ---
 
-## Tech Stack
+## 기술 스택
 <div>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
