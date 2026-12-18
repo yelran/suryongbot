@@ -1,6 +1,7 @@
+###### 🏆 2025 성신여대 IT 경진대회 최우수상
+
 # 성신여대 RAG 챗봇, 수룡이
 
-> 2025 성신여대 IT 경진대회 최우수상 출품작
 
 <img width="700" height="350" alt="챗봇 질문 리스트 추천" src="https://github.com/user-attachments/assets/665cddab-bafa-45a7-bf3d-ac6887d74db7" />
 
