@@ -2,7 +2,8 @@
 
 # 성신여대 모집요강 기반 입시 정보 · 페이지 출처 제공 RAG 챗봇
 
-<img width="1670" height="942" alt="표지_ver3" src="https://github.com/user-attachments/assets/5e2f8ad5-3a11-461c-886a-243328f9fa21" />
+<img width="1670" height="941" alt="표지_글자 없는 버전" src="https://github.com/user-attachments/assets/d5d1f157-b48a-423f-a704-854fa96ead93" />
+
 
 
 <br>
