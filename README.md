@@ -1,11 +1,18 @@
 ###### 🏆 2025 성신여대 IT 경진대회 최우수상
 
 # RAG 기반 입시 챗봇, 수룡이
+
 > 성신여자대학교 2026학년도 수시 모집요강 기반 RAG 챗봇
 
 <img width="350" height="312" alt="수룡이" src="https://github.com/user-attachments/assets/bdc8d32c-04e3-4620-bf0d-de92451630b8" />
 
 <br>
+
+
+
+<p align="center">
+  <img width="700" alt="챗봇 시연" src="https://github.com/yelran/suryongbot/raw/main/챗봇시연.gif" />
+</p>
 
 ---
 
