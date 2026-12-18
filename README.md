@@ -1,9 +1,8 @@
 ###### 🏆 2025 성신여대 IT 경진대회 최우수상
 
-# 성신여대 RAG 챗봇, 수룡이
+# 성신여대 모집요강 기반 입시 정보 · 페이지 출처 제공 RAG 챗봇
 
-
-<img width="700" height="350" alt="챗봇 질문 리스트 추천" src="https://github.com/user-attachments/assets/665cddab-bafa-45a7-bf3d-ac6887d74db7" />
+<img width="1670" height="942" alt="표지_ver3" src="https://github.com/user-attachments/assets/5e2f8ad5-3a11-461c-886a-243328f9fa21" />
 
 
 <br>
